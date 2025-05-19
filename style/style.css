@@ -1,0 +1,56 @@
+:root {
+    --main-bg: #3a3a3a;
+    --dark-bg: #202124;
+    --sub-bg: #5a5a5a;
+    --main-text: rgb(238, 238, 238);
+    --sub-text: #cfcfcf;
+    --mela-green: #30862d;
+    --table-hover: #737373;
+}
+
+.right-input {
+    width: 85% !important;
+}
+.left-label-input {
+    margin-left: 0px !important;
+}
+
+.v-expansion-panel-content__wrap {
+    padding: 0 12px 16px !important;
+}
+.left-label {
+    width: 20% !important;
+    min-width: 105px !important;
+}
+textarea {
+    /* This makes all of the textareas large, when I would really only like for the long description one to be larger */
+    height: 12em !important;
+}
+.v-expansion-panels {
+    margin-bottom: 300px
+}
+/* .refinersList {
+    min-width: 800px !important;
+}
+
+.v-list-item {
+    padding: 0 4px !important;
+    font-size: 1rem !important;
+} */
+
+/* .v-file-input__text {
+    border: 2px dashed #aaa;
+    border-radius: 5px;
+    width: 300px;
+    height: 200px;
+    line-height: 200px;
+    text-align: center;
+    color: #aaa;
+    margin: 20px;
+    position: relative;
+    cursor: pointer;
+}
+.v-file-input__text.hover {
+    border-color: #333;
+    color: #333;
+} */

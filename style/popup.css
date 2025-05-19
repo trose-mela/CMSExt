@@ -1,0 +1,17 @@
+* {
+    width: 300px;
+}
+.settingsToggle {
+    display: flex;
+    justify-content: space-between;
+}
+.settingsToggle .left {
+    width: 25%;
+}
+label {
+    font-size: 0.8rem;
+}
+input[type=checkbox] {
+    width: 20px;
+    height: 20px;
+}
