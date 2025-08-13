@@ -1,0 +1,90 @@
+/* Layout */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 0.85rem;
+  padding: 8px;
+  width: 300px;           /* replaces the old universal * { width: 300px } */
+  background: #f8f9fa;
+  color: #222;
+}
+
+/* Settings toggles */
+.settingsToggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 6px 0;
+  padding: 4px 0;
+  border-bottom: 1px solid #e7e7e7;
+}
+.settingsToggle .left { width: auto; }
+.settingsToggle label { font-size: 0.85rem; flex: 1; margin-left: 8px; }
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+/* Divider */
+.section-divider {
+  margin: 10px 0;
+  border: 0;
+  border-top: 1px solid #ccc;
+}
+
+/* CSV upload section */
+.csv-section { padding: 6px 0; }
+.csv-section h4 {
+  font-size: 0.9rem;
+  margin: 4px 0 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+.csv-section input[type="file"] {
+  font-size: 0.8rem;
+  margin-bottom: 8px;
+  width: 100%;
+}
+
+.btn-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.primary-btn,
+.clear-btn {
+  padding: 6px;
+  font-size: 0.8rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background-color: #007bff;
+  color: #fff;
+}
+.primary-btn:hover { background-color: #005ec6; }
+
+.clear-btn {
+  background-color: #e1e1e1;
+  color: #333;
+}
+.clear-btn:hover { background-color: #cfcfcf; }
+
+/* Status + meta */
+.csv-status {
+  min-height: 16px;
+  font-size: 0.78rem;
+  color: #666;
+  margin-bottom: 2px;
+}
+.csv-info {
+  font-size: 0.76rem;
+  color: #555;
+  line-height: 1.35;
+}

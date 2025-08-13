@@ -1,0 +1,149 @@
+* {
+    color: var(--main-text)
+}
+.theme--light.v-input, .theme--light.v-input input, .theme--light.v-input textarea {
+    color: var(--main-text) !important;
+}
+
+.v-application .mt-6 {
+    background-color: var(--main-bg);
+}
+.v-application--wrap {
+    background-color: var(--dark-bg);
+}
+.v-toolbar__content, .v-toolbar__extension  {
+    background-color: var(--main-bg);
+}
+.theme--light.v-text-field>.v-input__control>.v-input__slot:before {
+    border-color: green;
+}
+.theme--light.v-label {
+    color: lightgray !important;
+}
+.theme--light.v-select .v-select__selection--comma {
+    color: var(--main-text) !important;
+}
+.theme--light.v-sheet {
+    background-color: var(--main-bg) !important;
+}
+.v-application .grey.lighten-4.subtitle-1 {
+    background-color: var(--sub-bg) !important;
+}
+.theme--light.v-expansion-panels .v-expansion-panel {
+    background-color: var(--main-bg) !important;
+}
+.v-btn:not(.v-btn--round).v-size--large, .v-btn:not(.v-btn--round).v-size--default{
+    color: var(--main-text) !important;
+    border: none;
+    background-color: var(--mela-green) !important;
+}
+.theme--light.v-list-item .v-list-item__subtitle {
+    color: var(--sub-text) !important;
+}
+.v-chip--removable {
+    background-color: var(--sub-bg) !important;
+}
+.v-application .grey.lighten-3.image-grid {
+    background-color: var(--sub-bg) !important;
+}
+.v-btn:not(.v-btn--round).v-size--default.v-btn--disabled {
+    background-color: var(--main-bg) !important;
+}
+.theme--light.v-data-table {
+    background-color: var(--sub-bg) !important;
+}
+.theme--light.v-data-table.v-data-table--fixed-header thead th {
+    background-color: var(--sub-bg) !important;
+}
+tr:hover {
+    background-color: var(--table-hover) !important;
+}
+.v-application--is-ltr .v-textarea.v-text-field--enclosed .v-text-field__slot {
+    color: var(--main-text);
+} 
+input::placeholder {
+    color: var(--sub-text) !important;
+}
+.theme--light.v-list-item:not(.v-list-item--active):not(.v-list-item--disabled) {
+    background-color: var(--sub-bg) !important;
+}
+.v-application .grey.lighten-4 {
+    color: var(--main-text) !important;
+}
+.v-toolbar__title {
+    background-color: var(--main-bg) !important;
+}
+.v-navigation-drawer__content {
+    background-color: var(--main-bg) !important;
+}
+.v-input__slot.white {
+    background-color: var(--main-bg) !important;
+}
+.v-text-field--enclosed:not(.v-text-field--rounded)>.v-input__control>.v-input__slot {
+    background-color: var(--main-bg) !important;
+}
+.v-application .grey.lighten-3.text-center {
+    background-color: var(--sub-bg) !important;
+}
+.v-file-input__text {
+    color: var(--main-text) !important;
+}
+.v-application .theme--light.green.lighten-5 {
+    background-color: var(--dark-bg) !important;
+    border-color: var(--main-bg) !important;
+}
+.v-icon {
+    color: var(--main-text) !important;
+}
+.v-btn.v-btn--contained.theme--light.v-size--default.grey.lighten-3 {
+    color: var(--dark-bg) !important;
+}
+.theme--light.v-tabs-items {
+    background-color: var(--main-bg);
+}
+.v-window-item.v-window-item--active {
+    background-color: var(--main-bg);
+}
+.v-slide-group__wrapper {
+    background-color: var(--main-bg);
+}
+.v-tab:not(.v-tab--active) {
+    color: var(--sub-text) !important;
+}
+.elevation-2.grey.lighten-5.col.col-6 {
+    background-color: var(--main-bg) !important;
+}
+.container.grey.lighten-4.container--fluid {
+    background-color: var(--main-bg) !important;
+}
+.v-application a {
+    color: var(--main-text) !important;
+}
+.right-box {
+    background-color: var(--main-bg) !important;
+}
+.v-toolbar__extension {
+    height: 80px !important;
+}
+.v-window-item.v-window-item--active {
+    background-color: var(--main-bg) !important;
+}
+.categoryDetails {
+    background-color: var(--main-bg) !important;
+}
+.mainBox {
+    background-color: var(--main-bg) !important;
+}
+.v-card__title {
+    background-color: var(--main-bg) !important;
+}
+.v-divider {
+    display: none !important;
+}
+.v-list-item--link {
+    border-color: var(--main-bg) !important;
+    border-bottom: 1px solid var(--main-bg) !important;
+}
+.theme--light.v-small-dialog__menu-content {
+    background-color: var(--main-bg) !important;
+}

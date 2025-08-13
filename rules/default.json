@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "*://*/tracking/*",
+      "resourceTypes": ["xmlhttprequest", "script", "image"]
+    }
+  },
+    {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        { "header": "X-CMS-Tool", "operation": "set", "value": "CMS-Extension/3.1" }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||ctuscms.melaleuca.net/",
+      "resourceTypes": ["xmlhttprequest"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "responseHeaders": [
+        {
+          "header": "Content-Security-Policy",
+          "operation": "remove"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "||ctuscms.melaleuca.net/ProductCategories",
+      "resourceTypes": ["main_frame", "sub_frame"]
+    }
+  }
+]

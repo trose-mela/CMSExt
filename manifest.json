@@ -1,0 +1,93 @@
+{
+  "manifest_version": 3,
+  "name": "CMS Extension",
+  "version": "3.1",
+  "permissions": [
+    "storage",
+    "scripting",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "https://stusapincde.melaleuca.net/*",
+    "https://ctuscms.melaleuca.net/*",
+    "https://ct-apse-cms.sg.melaleuca.net/*",
+    "https://uauscms.melaleuca.net/*",
+    "https://qauscms.melaleuca.net/*"
+  ],
+  "background": {
+    "service_worker": "background.js"},
+
+
+
+"content_scripts": [
+    {
+      "matches": [
+        "https://ctuscms.melaleuca.net/*",
+        "https://ct-apse-cms.sg.melaleuca.net/*",
+        "https://uauscms.melaleuca.net/*",
+        "https://qauscms.melaleuca.net/*"
+      ],
+      "js": [
+        "scripts/content.js"
+      ],
+      "css": ["style/style.css"],
+      "run_at": "document_end",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "https://ctuscms.melaleuca.net/ProductCategories*"
+      ],
+      "js": [
+        "scripts/cms-enhancements.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "https://ctuscms.melaleuca.net/FacetsRefinersManagement"
+      ],
+      "css": ["style/facets.css"],
+      "run_at": "document_end",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "https://webcontentus.melaleuca.com/*"
+      ],
+      "css": ["style/darkModeLegacy.css"],
+      "run_at": "document_end",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "https://dep2.melaleuca.com/*"
+      ],
+      "js": ["scripts/publishbuttons.js"],
+      "run_at": "document_end",
+      "all_frames": false
+    }
+  ],
+  "action": {
+    "default_title": "CMS Extension",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "img/clogo16.png",
+    "32": "img/clogo32.png",
+    "64": "img/clogo64.png",
+    "128": "img/clogo128.png"
+  },
+
+  "web_accessible_resources": [
+    {
+      "resources": ["style/style.css", "style/darkMode.css", "data/family-stamps.csv"],
+      "matches": ["https://ctuscms.melaleuca.net/*", "https://ct-apse-cms.sg.melaleuca.net/*"]
+    },
+    {
+      "resources": ["style/darkModeLegacy.css"],
+      "matches": ["https://webcontentus.melaleuca.com/*"]
+    }
+  ]
+}

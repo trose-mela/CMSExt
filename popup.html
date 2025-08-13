@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="../style/popup.css" />
+  </head>
+  <body>
+    <p>A refresh is required for these settings to take effect</p>
+
+    <div class="settingsToggle">
+      <input type="checkbox" id="toggleImageLoader" class="left" />
+      <label for="toggleImageLoader">Image Loader</label>
+    </div>
+
+    <div class="settingsToggle">
+      <input type="checkbox" id="darkModeActive" class="left" />
+      <label for="darkModeActive">Dark Mode</label>
+    </div>
+
+    <div class="settingsToggle">
+      <input type="checkbox" id="displayRecentSearches" class="left" />
+      <label for="displayRecentSearches">Recent Searches</label>
+    </div>
+
+    <div class="settingsToggle">
+      <input type="checkbox" id="changeIndicator" class="left" />
+      <label for="changeIndicator">Change Indicator</label>
+    </div>
+
+    <hr class="section-divider" />
+
+    <!-- CSV upload panel -->
+    <div id="stamps-upload" class="csv-section">
+      <h4>Family Stamps CSV</h4>
+
+      <input id="cmsStampsFile" type="file" accept=".csv,text/csv" />
+
+      <div class="btn-row">
+        <button id="cmsUploadBtn" class="primary-btn">Upload &amp; Save</button>
+        <button id="cmsClearBtn" class="clear-btn">Clear</button>
+      </div>
+
+      <div id="cmsStampsStatus" class="csv-status"></div>
+
+      <div id="cmsStampsMeta" class="csv-info">
+        <div>Active source: <span id="cmsStampsSource">bundled</span></div>
+        <div>Last updated: <span id="cmsStampsUpdated">–</span></div>
+        <div>Rows parsed: <span id="cmsStampsRows">–</span></div>
+      </div>
+    </div>
+
+    <script src="../scripts/popup.js"></script>
+  </body>
+</html>

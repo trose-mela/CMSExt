@@ -1,0 +1,49 @@
+/* :root {
+    --main-bg: #3a3a3a;
+    --dark-bg: #202124;
+    --sub-bg: #5a5a5a;
+    --main-text: rgb(238, 238, 238);
+    --sub-text: #cfcfcf;
+    --mela-green: #30862d;
+    --table-hover: #737373;
+    --link-text: #9eb4f0
+}
+
+* {
+    text-shadow: none;
+}
+
+body {
+    background-color: var(--main-bg) !important;
+}
+
+table {
+    background-color: var(--main-bg) !important;
+}
+
+table tbody tr td div .menuSectionHeader.ui-accordion-header.ui-helper-reset.ui-state-default.ui-accordion-header-active.ui-state-active.ui-corner-top.ui-accordion-icons {
+    background-color: var(--sub-bg) !important;
+}
+th, .menuSubHeader, label, .cmsHeader, .padLeft, .facetLabel, .refinerLabel, .productInfoTable td, .subheader, #bracketDates, #timespanList, #pageEdit, .ContentImages, .ssisPackageName, h2, i, .section {
+    color: var(--main-text)
+}
+
+#ctl00_ContentPlaceHolder1_UpdatePanel1 h2, #ctl00_ContentPlaceHolder1_UpdatePanel2 h2, #ctl00_ContentPlaceHolder1_UpdatePanel3 h2 {
+    color: var(--dark-bg) !important;
+}
+
+input, select, textarea {
+    box-shadow: none !important;
+}
+.page-container, .tags-container {
+    background-color: var(--main-bg) !important;
+}
+ul.menu li a {
+    background-color: var(--sub-bg) !important;
+    text-shadow: none;
+    color: var(--link-text);
+}
+
+#ctl00_ContentPlaceHolder1_addProductMediaLinkButton, a {
+    color: var(--link-text);
+} */
